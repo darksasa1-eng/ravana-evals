@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darksasa1-eng.github.io/ravana-evals/sitemap.xml

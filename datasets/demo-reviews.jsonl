@@ -1,0 +1,2 @@
+{"id":"explain-dns","score":0.9,"reviewer":"example-reviewer","reason":"Illustrative score for the fixture response, not an independent model evaluation."}
+{"id":"review-backup","score":0.8,"reviewer":"example-reviewer","reason":"Illustrative score: recommends versioned backups and an off-device copy but does not discuss testing restores."}

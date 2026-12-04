@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible runner, scoring, or report issue
+title: "Bug: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version and Python version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Use synthetic data. Never include credentials or private prompts.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

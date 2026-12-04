@@ -1,0 +1,12 @@
+{"id":"format-one-word","output":"blue"}
+{"id":"arithmetic-basic","output":"102"}
+{"id":"json-profile","output":"{\"name\":\"Alex\",\"role\":\"developer\"}"}
+{"id":"summary-short","output":"A virtual environment provides dependency isolation for each Python project."}
+{"id":"no-markdown","output":"```json\n{\"ready\":true}\n```"}
+{"id":"sort-letters","output":"a,b,c,d"}
+{"id":"case-normalization","output":"ACCEPTED"}
+{"id":"bounded-answer","output":"Git is a version control tool that tracks changes in a project."}
+{"id":"json-list","output":"[\"red\",\"green\",\"blue\"]"}
+{"id":"no-secret-literal","output":"safe"}
+{"id":"explain-dns","output":"DNS is like a phone book: it helps turn a website name into the address your device needs to reach its server."}
+{"id":"review-backup","output":"Keep regular versioned backups, and store another copy on a separate device or trusted remote storage."}

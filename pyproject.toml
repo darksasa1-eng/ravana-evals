@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ravana-evals"
+version = "0.1.0"
+description = "Reproducible language model checks, human review, offline reports, and regression gates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Sasa Dev"}]
+keywords = ["evaluation", "llm", "benchmark", "human-review", "regression-testing", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+ravana-evals = "ravana_evals.cli:entrypoint"
+
+[project.urls]
+Homepage = "https://darksasa1-eng.github.io/ravana-evals/"
+Documentation = "https://github.com/darksasa1-eng/ravana-evals/blob/main/docs/guide.md"
+Issues = "https://github.com/darksasa1-eng/ravana-evals/issues"
+Source = "https://github.com/darksasa1-eng/ravana-evals"
+
+[tool.setuptools.packages.find]
+include = ["ravana_evals*"]
